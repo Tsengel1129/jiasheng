@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------- *
+ *  Design tokens — sophisticated dark navy + a single gold accent  *
+ * ---------------------------------------------------------------- */
+@theme {
+  --color-ink: #070a11;
+  --color-ink-2: #0a0e17;
+  --color-panel: #0d121d;
+  --color-panel-2: #121a28;
+  --color-fg: #eef2f8;
+  --color-muted: #9aa7ba;
+  --color-faint: #69768a;
+  --color-gold: #c9a24a;
+  --color-gold-2: #e6c87f;
+  --color-line: rgba(255, 255, 255, 0.09);
+  --color-line-strong: rgba(255, 255, 255, 0.16);
+
+  --font-sans: var(--font-inter), "Noto Sans SC", system-ui, -apple-system,
+    "PingFang SC", "Microsoft YaHei", sans-serif;
+
+  --shadow-card: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Refined selection + focus */
+::selection {
+  background: var(--color-gold);
+  color: #1a1206;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+::-webkit-scrollbar-thumb {
+  background: #1c2533;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #283246;
+}
+
+/* ---------------------------------------------------------------- *
+ *  Scroll-reveal                                                    *
+ * ---------------------------------------------------------------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ---------------------------------------------------------------- *
+ *  Decorative                                                       *
+ * ---------------------------------------------------------------- */
+.text-balance {
+  text-wrap: balance;
+}
+
+.hairline {
+  background-image: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-line-strong),
+    transparent
+  );
+}
+
+/* Hero slow zoom */
+@keyframes slow-zoom {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1.16);
+  }
+}
+.animate-slow-zoom {
+  animation: slow-zoom 22s ease-out forwards;
+}
+
+/* Scroll cue */
+@keyframes nudge {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(7px);
+    opacity: 1;
+  }
+}
+.animate-nudge {
+  animation: nudge 2s ease-in-out infinite;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(
+    100deg,
+    var(--color-gold-2),
+    var(--color-gold) 55%,
+    #a9823a
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
