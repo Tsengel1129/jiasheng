@@ -136,22 +136,6 @@ export const SEGMENTS: { photo: string; title: L; text: L }[] = [
     },
   },
   {
-    photo: PHOTOS.segAirport,
-    title: { zh: "国际机场建设", en: "International Airport Construction" },
-    text: {
-      zh: "在多个国家承建现代化机场，涵盖航站楼、跑道及配套设施。",
-      en: "Constructing modern airports across multiple countries — terminals, runways and supporting facilities.",
-    },
-  },
-  {
-    photo: PHOTOS.segAI,
-    title: { zh: "人工智能与科技", en: "AI & Technology" },
-    text: {
-      zh: "投资并研发人工智能与数字技术，赋能产业升级与智慧城市治理。",
-      en: "Investing in and developing artificial intelligence and digital technology to power industrial upgrading and smart-city governance.",
-    },
-  },
-  {
     photo: PHOTOS.segConstruction,
     title: { zh: "工程建设", en: "Construction & Engineering" },
     text: {
@@ -269,10 +253,10 @@ export const CERTS_NOTE = {
 /* ------------------------------ Stats ---------------------------- */
 
 export const STATS: { value: number; suffix: string; label: L }[] = [
-  { value: 120, suffix: "+", label: { zh: "已交付项目", en: "Projects Delivered" } },
-  { value: 20, suffix: "+", label: { zh: "业务覆盖国家", en: "Countries of Operation" } },
-  { value: 15, suffix: "+", label: { zh: "集团发展历程（年）", en: "Years of Growth" } },
-  { value: 3000, suffix: "+", label: { zh: "集团员工", en: "Group Employees" } },
+  { value: 25, suffix: "+", label: { zh: "已交付项目", en: "Projects Delivered" } },
+  { value: 2, suffix: "", label: { zh: "蒙古、中国", en: "Mongolia, China" } },
+  { value: 3, suffix: "", label: { zh: "集团发展历程（年）", en: "Years of Growth" } },
+  { value: 60, suffix: "+", label: { zh: "集团员工", en: "Group Employees" } },
 ];
 
 export const STATS_INTRO = {

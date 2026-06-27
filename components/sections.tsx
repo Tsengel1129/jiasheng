@@ -218,8 +218,8 @@ export function Businesses() {
             <Reveal delay={100}>
               <h2 className="mt-6 max-w-2xl text-balance text-3xl font-semibold leading-tight tracking-tight sm:text-4xl lg:text-[2.75rem]">
                 {lang === "zh"
-                  ? "七大核心产业，协同驱动增长"
-                  : "Seven core industries, driving growth together"}
+                  ? "五大核心产业，协同驱动增长"
+                  : "Five core industries, driving growth together"}
               </h2>
             </Reveal>
           </div>
