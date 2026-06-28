@@ -191,15 +191,6 @@ export const PROJECTS: { photo: string; location: L; title: L; text: L }[] = [
     },
   },
   {
-    photo: PHOTOS.projAirport,
-    location: { zh: "亚洲", en: "Asia" },
-    title: { zh: "区域国际机场工程", en: "Regional International Airport" },
-    text: {
-      zh: "现代化航站楼与跑道工程，全面提升区域互联互通能力。",
-      en: "Modern terminal and runway works that strengthen regional connectivity.",
-    },
-  },
-  {
     photo: PHOTOS.projArch,
     location: { zh: "多国", en: "Multiple Countries" },
     title: { zh: "城市综合体与基础设施", en: "Urban Complex & Infrastructure" },
